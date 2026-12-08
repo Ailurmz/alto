@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Versión espejo. La web oficial es https://altoagencia.com
